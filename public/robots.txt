@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /create
+Allow: /privacy
+Allow: /terms
+Disallow: /x/
+Disallow: /manage/
+Disallow: /ready/
+Disallow: /admin
+Disallow: /api/

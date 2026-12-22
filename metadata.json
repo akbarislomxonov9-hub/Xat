@@ -1,0 +1,6 @@
+{
+  "name": "Xat",
+  "description": "Yaqinlaringizga iliq xat, savol yoki tabrik yaratib havola orqali yuborish platformasi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

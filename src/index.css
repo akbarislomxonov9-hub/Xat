@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-xat-bg: #1A0B1F;
+  --color-xat-surface: #25122C;
+  --color-xat-surface-hover: #2E1736;
+  --color-xat-pink: #FF4D8D;
+  --color-xat-purple: #7B3FE4;
+  --color-xat-yellow: #FFC857;
+  --color-xat-text: #FFF5F8;
+  --color-xat-muted: #DCC7D4;
+  --font-display: "Pacifico", cursive;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --xat-bg: #1A0B1F;
+  --xat-surface: #25122C;
+  --xat-pink: #FF4D8D;
+  --xat-purple: #7B3FE4;
+  --xat-yellow: #FFC857;
+  --xat-text: #FFF5F8;
+  --xat-muted: #DCC7D4;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--xat-bg);
+  color: var(--xat-text);
+  font-family: var(--font-sans);
+}
+
+body {
+  min-height: 100svh;
+  overflow-x: hidden;
+  background-color: var(--xat-bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(123, 63, 228, 0.24), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 88% 22%, rgba(255, 77, 141, 0.16), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 12% 78%, rgba(255, 200, 87, 0.08), transparent 70%);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+@keyframes xat-float-heart {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.92) rotate(0deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: var(--heart-opacity, 0.28);
+  }
+  82% {
+    opacity: var(--heart-opacity, 0.24);
+  }
+  100% {
+    transform: translate3d(var(--heart-drift, 18px), -108vh, 0) scale(1.08) rotate(var(--heart-tilt, 14deg));
+    opacity: 0;
+  }
+}
+
+.xat-floating-heart {
+  animation-name: xat-float-heart;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .xat-floating-heart {
+    animation: none !important;
+    opacity: 0.16 !important;
+  }
+}
